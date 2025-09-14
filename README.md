@@ -1,1 +1,1 @@
-https://entertainmenthub.netlify.app/
+https://entertainment-hub-master.vercel.app/
